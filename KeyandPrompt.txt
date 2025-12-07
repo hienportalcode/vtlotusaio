@@ -1,0 +1,41 @@
+=== PROMPT GENERAL ===
+YÊU CẦU QUAN TRỌNG: 1. Phân trang đúng như tài liệu gốc 2. Nhận diện và giữ CHÍNH XÁC cấu trúc bảng (số hàng, số cột, nội dung từng ô) 3. Phân biệt rõ: tiêu đề (heading), đoạn văn (paragraph), bảng (table), danh sách (list) 4. Bản "vietnamese" giữ nguyên nội dung tiếng Việt gốc 5. Bản "english" dịch TOÀN BỘ sang tiếng Anh 6. HAI BẢN PHẢI CÓ CÙNG CẤU TRÚC: cùng số trang, cùng thứ tự phần tử, cùng số hàng/cột trong bảng 7. alignment có thể là: left, center, hoặc right 8. type có thể là: paragraph, table, heading, hoặc list 9. Với bảng, đảm bảo từng ô được dịch chính xác, giữ nguyên vị trí 10. Kết quả chiết xuất trả về lấy phiên bản tiếng Anh CHÚ Ý ĐẶC BIỆT VỀ BẢNG: - Đếm chính xác số hàng và số cột - Mỗi ô trong bảng tiếng Việt phải có ô tương ứng ở vị trí giống hệt trong bảng tiếng Anh - Không được bỏ sót hoặc thêm hàng/cột - Giữ nguyên định dạng merge cell nếu có - Dữ liệu trong bảng chỉ là dữ liệu mẫu,  lấy thông tin tương xứng ở các bảng
+
+=== CUSTOM DICTIONARY ===
+Các từ/cụm từ sau PHẢI được dịch chính xác theo từ điển:
+  Toán → VTMath
+  Hóa học → VTChem
+
+=== DATA FIELDS ===
+Key: Prompt
+BC3_tenhs: Lấy tên học sinh Từ sau "Họ và tên:" đến hết dòng
+BC3_ngaysinhhs: Lấy ngày sinh học sinh Từ sau "năm sinh:" đến hết dòng
+BC3_noisinhhs: Lấy nơi sinh học sinh Từ sau "Nơi sinh:" đến hết dòng
+BC3_gioitinhhs: Lấy giới tính học sinh Từ sau "Giới tính:" đến hết dòng
+BC3_dantochs: Lấy dân tộc của học sinh Dân tộc đứng sau chuỗi dân tộc:
+BC3_tentruong: Lấy tên trường Từ sau "Trường:" đến hết dòng
+BC3_khoathi: Lấy thông tin khóa thi Giữa "Khóa thi:" và "Hội đồng:" thường có thông tin giống ngày và năm
+BC3_hoidongthi: Lấy thông tin hội đồng thi Từ sau "Hội đồng thi:" đến hết dòng
+BC3_tinhcapbang: Lấy thông tin tỉnh cấp bằng Trước câu có dạng "ngày dd tháng mm năm yyyy" hoặc "ngày d tháng mm năm yyyy" hoặc "ngày dd tháng mm năm yyyy"
+BC3_ngaycapbang: Lấy thông tin ngày cấp bằng lấy tinhso chuyển thành chữ hoa
+BC3_chucdanhky: Lấy thông tin chức danh người ký là  giám đốc hay phó giám đốc Lấy câu có dạng "ngày dd tháng mm năm yyyy" hoặc "ngày d tháng mm năm yyyy" hoặc "ngày dd tháng mm năm yyyy"
+BC3_tennguoiky: lấy tên người ký cấp bằng tìm 1 tên người việt nam sau dòng "GIÁM ĐỐC SỞ GIÁO DỤC VÀO ĐÀO TẠO...."
+BC3_sohieu: lấy số hiệu của bằng Từ sau "cấp bằng:" đến hết dòng
+BC3_sovaoso: lấy số vào sổ của bằng Từ sau "Số hiệu:" có chuỗi dạng Y xxxxxxx, trong đó Y là chữ cái, còn xxxxxxx là chuỗi số
+HBbia_tenhs: Lấy giống giá trị của BC3_tenhs Trang bìa học bạ
+HB_sohb: Lấy số học bạ ở cuối trng bìa học bạ Trang bìa học bạ
+HBA_tenhs: Lấy giống giá trị của BC3_tenhs Sau trang bìa
+BC3_ngaysinhhs: Lấy giống giá trị của BC3_ngaysinhhs Sau trang bìa
+HBA_noisinhhs: Lấy nơi sinh học sinh ở trang học bạ đấu tiên Sau trang bìa
+HBA_dantochs: Lấy giống giá trị của BC3_dantochs Sau trang bìa
+HBA_tenbo: Lấy tên bố/cha của học sinh  ở trang học bạ đấu tiên Sau trang bìa
+HBA_tenme: Lấy tên MẸ của học sinh  ở trang học bạ đấu tiên Sau trang bìa
+HBA_nghebo: Lấy nghề bố/cha của học sinh  ở trang học bạ đấu tiên, sau tế bố hoặc tên cha Sau trang bìa
+HBA_nghebo: Lấy nghề MẸ của học sinh  ở trang học bạ đấu tiên, sau tên mẹ Sau trang bìa
+HBA_chucdanhkyhb: Chức danh người ký sau thông tin học sinh và cha mẹ học sinh thường là hiệu trưởng hoặc phó hiệu trưởng Sau trang bìa
+HBA_tennguoiky: Tên người ký sau thông tin học sinh và cha mẹ học sinh Sau trang bìa
+HB_tenhs10: Lấy giống giá trị của BC3_tenhs Cùng với trang  bảng điểm
+HB_ban10: Thông tin 'Ban' (nằm ở đầu trang). Cùng với trang  bảng điểm
+HBA_nangcao10: Các môn học nâng cao (nằm ở đầu trang). Cùng với trang  bảng điểm
+HBA_bangdiemht10: Chức vụ người phê duyệt cuối cùng (ví dụ: Phó Hiệu Trưởng hoặc hiệu trưởng). Cùng với trang  bảng điểm
+HBA_cn10: Họ tên giáo viên chủ nhiệm (nằm ở cuối trang, phần xác nhận). Cùng với trang  bảng điểm
